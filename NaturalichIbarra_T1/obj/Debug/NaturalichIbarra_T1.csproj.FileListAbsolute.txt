@@ -1,0 +1,8 @@
+C:\Users\UCLAB824\source\repos\NaturalichIbarra_T1\NaturalichIbarra_T1\bin\Debug\NaturalichIbarra_T1.exe.config
+C:\Users\UCLAB824\source\repos\NaturalichIbarra_T1\NaturalichIbarra_T1\bin\Debug\NaturalichIbarra_T1.exe
+C:\Users\UCLAB824\source\repos\NaturalichIbarra_T1\NaturalichIbarra_T1\bin\Debug\NaturalichIbarra_T1.pdb
+C:\Users\UCLAB824\source\repos\NaturalichIbarra_T1\NaturalichIbarra_T1\obj\Debug\NaturalichIbarra_T1.csproj.AssemblyReference.cache
+C:\Users\UCLAB824\source\repos\NaturalichIbarra_T1\NaturalichIbarra_T1\obj\Debug\NaturalichIbarra_T1.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB824\source\repos\NaturalichIbarra_T1\NaturalichIbarra_T1\obj\Debug\NaturalichIbarra_T1.exe
+C:\Users\UCLAB824\source\repos\NaturalichIbarra_T1\NaturalichIbarra_T1\obj\Debug\NaturalichIbarra_T1.pdb
+C:\Users\UCLAB824\source\repos\NaturalichIbarra_T1\NaturalichIbarra_T1\obj\Debug\NaturalichIbarra_T1.exe.config
