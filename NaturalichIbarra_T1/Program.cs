@@ -10,12 +10,12 @@ namespace NaturalichIbarra_T1
     {
         static void Main(string[] args)
         {
-            int suma = 0; //se declara la variable
+            int suma = 0;
 
-            for (int i = 100; i <= 200; i+=2) // (bucle) 
+            for (int i = 100; i <= 200; i+=2)
             {
                 {
-                    if (i < 150 || i > 176) // Excluye el rango entre 150 y 176 (inclusive)
+                    if (i < 150 || i > 176)
                     {
                         suma += i;
                     }
@@ -27,4 +27,5 @@ namespace NaturalichIbarra_T1
         }
     }
 }
+
 
